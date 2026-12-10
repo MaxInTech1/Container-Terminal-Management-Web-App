@@ -1,5 +1,13 @@
+"use client";
+import { useRouter } from "next/navigation";
+{/* JUST TAKING THE PISS HERE PASS ON!!!! */}
+
+
 export default function HomePage() {
+  const router = useRouter();
   return (
+
+
     <div className="mx-auto flex max-w-5xl flex-col gap-6">
       <div className="rounded-lg border border-slate-200 bg-white p-6">
         <div className="flex items-center gap-3">
@@ -10,6 +18,14 @@ export default function HomePage() {
           </div>
         </div>
       </div>
+
+      {/* JUST TAKING THE PISS HERE PASS ON!!!! */}
+      <div className="flex justify-center my-4">
+        <button className="bg-amber-800 text-white rounded px-4 py-2 cursor-pointer" onClick={() => router.back()}>
+          Back
+        </button>
+      </div>
+      {/* JUST TAKING THE PISS HERE PASS ON!!!! */}
 
       <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
         <div className="rounded-lg border border-slate-200 bg-white p-5">

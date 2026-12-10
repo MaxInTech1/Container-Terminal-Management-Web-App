@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Sidebar from "@/components/Sidebar";
 import Footer from "@/components/Footer";
 
+
 export default function DashboardLayout({children,}: {children: React.ReactNode;}) {
   return (
     <div className="flex h-screen overflow-hidden bg-[#eef2f6] font-sans text-slate-800">

@@ -1,5 +1,5 @@
 import HomePage from "@/components/HomePage";
 
-export default function DashboardPage() {
+export default function Dashboard() {
   return <HomePage />;
-}
+};
