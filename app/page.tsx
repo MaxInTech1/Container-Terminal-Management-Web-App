@@ -1,5 +1,4 @@
-import LoginPage from "@/components/LoginPage";
-
-export default function Dashboard() {
-    return <LoginPage />;
+import { redirect } from 'next/navigation';
+export default function Home() {
+    redirect('/login')
 };
