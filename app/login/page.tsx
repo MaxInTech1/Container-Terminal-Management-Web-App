@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 "use client";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
@@ -31,12 +32,12 @@ const router = useRouter();
           <img
             src="/DP_World.png"
             alt="DP World Logo"
-            className="h-24 w-auto max-w-[170px] object-contain"
+            className="h-24 w-auto max-w-42.5 object-contain"
           />
         </div>
 
       <form onSubmit={handleLogin}>
-        <div className="flex w-full max-w-[300px] flex-col gap-6">
+        <div className="flex w-full max-w-75 flex-col gap-6">
           <input
             type="text"
             placeholder="Username"
