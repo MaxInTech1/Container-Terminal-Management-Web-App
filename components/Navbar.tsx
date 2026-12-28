@@ -1,34 +1,34 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+
 export default function Navbar() {
-    return (
-        <header className="flex h-16 shrink-0 items-center justify-between border-b border-slate-200 bg-white px-6">
+  const router = useRouter();
 
-            <div className="flex items-center gap-4">
+  return (
+    <header className="relative flex h-16 shrink-0 items-center justify-end border-b border-white/10 bg-[#0d122b] px-6 text-white">
+      <span className="pointer-events-none absolute left-1/2 -translate-x-1/2 text-base font-semibold text-white">
+        Terminal Operating System
+      </span>
 
-                <div className="flex items-center gap-2.5">
-
-                    <img
-                        src="/dpworld_djen_djen_black_text.png"
-                        alt="dpworld_djen_djen"
-                        className="h-10 w-auto shrink-0 object-contain"
-                    />
-                </div>
-
-
-            </div>
-
-            <span className="text-base font-semibold text-slate-800">Terminal Operating System</span>
-            <div>
-                
-                <button type="button" aria-label="Account" className="flex items-center rounded-full p-1 transition hover:bg-slate-100">
-
-                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#1e293b] text-xs font-semibold text-white ring-2 ring-slate-200">
-                        <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" aria-hidden="true">
-                            <circle cx="12" cy="8" r="4" />
-                            <path d="M4 20c0-3.3 3.6-5.5 8-5.5s8 2.2 8 5.5" />
-                        </svg>
-                    </span>
-                </button>
-            </div>
-        </header>
-    );
+      {/* Right: Account / Back to Login */}
+      <button
+        type="button"
+        aria-label="Account"
+        onClick={() => router.push("/login")}
+        className="flex items-center rounded-full p-1 transition hover:bg-white/10"
+      >
+        <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-white ring-1 ring-white/20">
+          <svg
+            viewBox="0 0 24 24"
+            className="h-5 w-5 fill-current"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 20c0-3.3 3.6-5.5 8-5.5s8 2.2 8 5.5" />
+          </svg>
+        </span>
+      </button>
+    </header>
+  );
 }
