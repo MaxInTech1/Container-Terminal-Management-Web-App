@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import Link from "next/link";
 import { ShieldCheck, Container } from "lucide-react";
 import { NavMain } from "@/components/nav-main";
 import { NavUser } from "@/components/nav-user";
@@ -61,7 +62,8 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
       <SidebarHeader>
         <SidebarMenu>
           <SidebarMenuItem>
-            <SidebarMenuButton size="lg" render={<a href="/Home" />}>
+            <SidebarMenuButton size="lg">
+              <Link href="/Home" className="flex items-center gap-2"></Link>
   <img
     src="/dp-world-logo.png"
     alt="DP World"
