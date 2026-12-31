@@ -22,8 +22,8 @@ const router = useRouter();
   };
 
   return (
-    <div className="flex flex-col gap-6">
-      <Card className="overflow-hidden p-0">
+    <div className="fixed inset-0 flex min-h-screen w-full items-center justify-center bg-gradient-to-br from-[#17153B] via-[#2E2A72] to-[#3E3C90] p-6 md:p-10">
+      <Card className="w-full max-w-4xl">
         <CardContent className="grid p-0 md:grid-cols-2">
           <form className="p-6 md:p-8" onSubmit={handleLogin}>
             <FieldGroup>
