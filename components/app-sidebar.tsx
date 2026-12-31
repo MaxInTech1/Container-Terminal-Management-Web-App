@@ -2,7 +2,7 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import { ShieldCheck, Container } from 'lucide-react';
+import { ShieldCheck, Container, Settings, PackageArrowBendUpLeft, Layers, Eye, WarehouseArrowUp, Undo2, LayersArrowUp, Forklift, Cuboid, Box, LayersArrowDown, ArrowDownFromLine, DoorOpen, DoorClosedCog, DoorClosed, SquareArrowLeftExit, SquareArrowRightEnter, ChartNoAxesCombined } from 'lucide-react';
 import { NavMain } from '@/components/nav-main';
 import { NavUser } from '@/components/nav-user';
 import {
@@ -15,6 +15,7 @@ import {
   SidebarMenuItem,
   SidebarRail,
 } from '@/components/ui/sidebar';
+import { title } from 'process';
 
 const data = {
   user: {
@@ -29,32 +30,62 @@ const data = {
       icon: <ShieldCheck />,
       isActive: false,
       items: [
-        { title: 'Add User', url: '/Home/admin/add-user' },
+        { title: 'Add User', url: '/Home/admin/Add-user' },
         { title: 'Users Management', url: '/Home/admin/users-management' },
       ],
     },
     {
       title: 'OPERATIONS',
       url: '#',
-      icon: <Container />,
+      icon: <Settings />,
       isActive: true,
       items: [
-        { title: 'Stack Containers', url: '/Home/operations/stack-containers' },
-        { title: 'Moves', url: '/Home/operations/moves' },
-        { title: 'House Keeping', url: '/Home/operations/house-keeping' },
-        { title: 'Move to Visit', url: '/Home/operations/move-to-visit' },
-        { title: 'Visits', url: '/Home/operations/visits' },
-        { title: 'Return (CI-To Yard)', url: '/Home/operations/return-yard' },
-        { title: 'Lift On', url: '/Home/operations/lift-on' },
-        { title: 'Lift On RX', url: '/Home/operations/lift-on-rx' },
-        { title: 'Lift Off Full', url: '/Home/operations/lift-off-full' },
-        { title: 'Lift Off Empty', url: '/Home/operations/lift-off-empty' },
-        { title: 'Containers SSR', url: '/Home/operations/containers-ssr' },
-        { title: 'Containers Flota', url: '/Home/operations/containers-flota' },
+        { title: 'Stack Containers', url: '/Home/Operations/StackContainer', icon: <Container /> },
+        { title: 'Moves', url: '/Home/Operations/Move', icon: <PackageArrowBendUpLeft /> },
+        { title: 'House Keeping', url: '/Home/Operations/HouseKeeping', icon: <Layers /> },
+        { title: 'Move to Visit', url: '/Home/Operations/MoveToVisit', icon: <WarehouseArrowUp /> },
+        { title: 'Visits', url: '/Home/Operations/Visits' , icon: <Eye /> },
+        { title: 'Return (CI-To Yard)', url: '/Home/Operations/Return-C-To-Yard', icon: <Undo2 /> },
+        { title: 'Lift On', url: '/Home/Operations/LiftOn', icon: <LayersArrowUp /> },
+        { title: 'Lift On RX', url: '/Home/Operations/LiftOnRx', icon: <Forklift />},
+        { title: 'Lift Off Full', url: '/Home/Operations/LiftOffFull', icon: <ArrowDownFromLine /> },
+        { title: 'Lift Off Empty', url: '/Home/Operations/LiftOffEmpty', icon: <LayersArrowDown /> },
+        { title: 'Containers SSR', url: '/Home/Operations/ContainerSSR', icon: <Box /> },
+        { title: 'Containers Flota', url: '/Home/Operations/ContainerFlota', icon: <Cuboid /> },
       ],
     },
-  ],
+{
+      title: 'Gate',
+      url: '#',
+      icon: <DoorClosedCog />,
+      isActive: false,
+      items: [
+        { title: 'Gate In', url: '/Home/Gate/Gate-in', icon: <SquareArrowRightEnter /> },
+        { title: 'Gate Out', url: '/Home/Gate/Gate-out', icon: <SquareArrowLeftExit /> },
+      ],
+},
+
+{
+      title: 'Clients',
+      url: '#',
+      icon: <Container />,
+      isActive: false,
+      items: [
+        { title: 'Containers', url: '/Home/clients/container', icon: <Container /> },
+        { title: 'Reports', url: '/Home/clients/reports', icon: <ChartNoAxesCombined /> },
+      ],
+},
+  ]
 };
+
+
+
+
+
+
+
+
+
 
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
   return (
