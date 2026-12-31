@@ -1,5 +1,5 @@
 "use client"
-import link from "next/link"
+import Link from "next/link"
 import {
   Collapsible,
   CollapsibleContent,
@@ -34,7 +34,7 @@ export function NavMain({
 }) {
   return (
     <SidebarGroup>
-      <SidebarGroupLabel>Platform</SidebarGroupLabel>
+      <SidebarGroupLabel>Services</SidebarGroupLabel>
       <SidebarMenu>
         {items.map((item) => (
           <Collapsible

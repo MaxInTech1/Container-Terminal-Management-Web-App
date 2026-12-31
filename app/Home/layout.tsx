@@ -1,5 +1,6 @@
 import { AppSidebar } from '@/components/app-sidebar';
 import { Separator } from '@/components/ui/separator';
+import { ModeToggle } from '@/components/mode-toggle';
 import {
     SidebarInset,
     SidebarProvider,
@@ -15,15 +16,18 @@ export default function HomeLayout({
         <SidebarProvider>
             <AppSidebar />
             <SidebarInset>
-                <header className="flex h-14 shrink-0 items-center gap-2 border-b px-4">
-                    <SidebarTrigger className="-ml-1" />
-                    <Separator orientation="vertical" className="mr-2 h-4" />
-                    <span className="text-sm font-semibold">
-                        Terminal Operating System
-                    </span>
+                <header className="flex h-14 shrink-0 items-center justify-between gap-2 border-b px-4">
+                    <div className="flex items-center gap-2">
+                        <SidebarTrigger className="-ml-1" />
+                        <Separator orientation="vertical" className="mr-2 h-4" />
+                        <span className="text-sm font-semibold">
+                            Terminal Operating System
+                        </span>
+                    </div>
+                    <ModeToggle />
                 </header>
 
-                <main className="flex-1 bg-slate-50/50 p-4 md:p-6">{children}</main>
+                <main className="flex-1 p-4 md:p-6">{children}</main>
 
                 <footer className="flex justify-between border-t px-4 py-3 text-xs text-muted-foreground">
                     <span>All rights reserved to DP World</span>

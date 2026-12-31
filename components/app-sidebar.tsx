@@ -62,13 +62,18 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
       <SidebarHeader>
         <SidebarMenu>
           <SidebarMenuItem>
-            <SidebarMenuButton size="lg">
-              <Link href="/Home" className="flex items-center gap-2"></Link>
+            <SidebarMenuButton size="lg" render={<Link href="/Home" />}>
               <img
                 src="/dp-world-logo.png"
                 alt="DP World"
-                className="size-11 object-contain"
+                className="size-11 object-contain dark:hidden"
               />
+              <img
+                src="/dp-world-logo-dark.png"
+                alt="DP World"
+                className="hidden size-11 object-contain dark:block"
+              />
+
               <div className="grid flex-1 text-left text-sm leading-tight">
                 <span className="truncate font-semibold">DP WORLD</span>
                 <span className="truncate text-xs text-muted-foreground">
