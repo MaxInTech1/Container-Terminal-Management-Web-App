@@ -36,15 +36,15 @@ export function NavMain({
   return (
     <SidebarGroup>
       <SidebarGroupLabel>Services</SidebarGroupLabel>
-      <SidebarMenu>
+      <SidebarMenu  >
         {items.map((item) => (
           <Collapsible
             key={item.title}
             defaultOpen={item.isActive}
-            className="group/collapsible"
+            className=" group/collapsible"
             render={<SidebarMenuItem />}
           >
-            <CollapsibleTrigger
+            <CollapsibleTrigger className="cursor-pointer"
               render={<SidebarMenuButton tooltip={item.title} />}
             >
               {item.icon}
@@ -52,9 +52,9 @@ export function NavMain({
               <HugeiconsIcon icon={ArrowRight01Icon} strokeWidth={2} className="ml-auto transition-transform duration-200 group-data-open/collapsible:rotate-90" />
             </CollapsibleTrigger>
             <CollapsibleContent>
-              <SidebarMenuSub>
+              <SidebarMenuSub >
                 {item.items?.map((subItem) => (
-                  <SidebarMenuSubItem key={subItem.title}>
+                  <SidebarMenuSubItem  key={subItem.title}>
                     <SidebarMenuSubButton render={<a href={subItem.url} />}>
                       {subItem.icon}
                       <span>{subItem.title}</span>

@@ -71,7 +71,7 @@ const router = useRouter();
 />
               </Field>
               <Field>
-                <Button type="submit" className="hover:bg-green-600 h-10 gap-5 text-sm font-medium">
+                <Button  type="submit" className="hover:bg-green-600 cursor-pointer h-10 gap-5 text-sm font-medium">
                   Login
                 </Button>
               </Field>

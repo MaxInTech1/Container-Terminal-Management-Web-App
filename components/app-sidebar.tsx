@@ -22,6 +22,7 @@ const data = {
     name: 'Admin',
     email: 'admin@dpworld-djendjen.com',
     avatar: '/dp-world-logo.png',
+    avatar2: '/dp-world-logo-dark.png',
   },
   navMain: [
     {
@@ -75,18 +76,9 @@ const data = {
         { title: 'Reports', url: '/Home/clients/reports', icon: <ChartNoAxesCombined /> },
       ],
 },
-  ]
+]
+
 };
-
-
-
-
-
-
-
-
-
-
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
   return (
     <Sidebar collapsible="icon">
