@@ -32,7 +32,12 @@ const router = useRouter();
   };
   return (
     <div className="flex min-h-screen w-full flex-col items-center justify-center gap-6 bg-linear-to-b from-[#171c47] to-[#27277a] p-6">
-      <Image src="/dp-world-logo-dark.png" alt="DP World Logo" className="w-40 mx-auto block" />
+      <Image 
+      src="/dp-world-logo-dark.png" 
+      width={160}
+      height={48}
+      alt="DP World Logo" 
+      className="w-40 h-auto mx-auto block" />
       <Card className="w-full max-w-md">
       <CardHeader>
         <CardTitle className="text-xl align-items-center justify-center text-center font-semibold">
