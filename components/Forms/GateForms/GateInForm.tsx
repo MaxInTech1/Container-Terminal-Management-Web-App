@@ -87,7 +87,7 @@ export default function GateInForm() {
             renderForm={() => (
                 <form onSubmit={handleSubmit} className="space-y-4">
                     <div className="grid grid-cols-1 gap-4 md:grid-cols-12 md:items-end">
-                        <div className="space-y-2 md:col-span-3">
+                        <div className="space-y-2 md:col-span-6">
                             <Label>Engine / ITV</Label>
                             <Select value={itv} onValueChange={(v) => setItv(v ?? "")}>
                                 <SelectTrigger className="w-full">
@@ -99,9 +99,7 @@ export default function GateInForm() {
                                     <SelectItem value="RTG-01">RTG-01</SelectItem>
                                 </SelectContent>
                             </Select>
-                        </div>
 
-                        <div className="space-y-2 md:col-span-4">
                             <Label htmlFor="container">Container Number</Label>
                             <div className="flex gap-2">
                                 <Input
@@ -147,7 +145,7 @@ export default function GateInForm() {
                             Confirm Gate In
                         </Button>
                     </div>
-                </form>
+                </ form>
             )}
             renderRow={(row) => (
                 <tr key={row.id} className="transition-colors hover:bg-muted/40">
