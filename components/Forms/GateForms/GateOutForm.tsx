@@ -35,15 +35,6 @@ const INITIAL_RECORDS: GateOutRecord[] = [
         status: "In progress",
     },
     {
-        id: "GO-2042",
-        truckNumber: "0923351106",
-        batNum: "075",
-        container: "MSCU 482910-3",
-        dateIn: "13/12/2026 11:33:31",
-        usernameIn: "Tmoumene",
-        status: "Queued",
-    },
-    {
         id: "GO-2043",
         truckNumber: "0002951125",
         batNum: "079",

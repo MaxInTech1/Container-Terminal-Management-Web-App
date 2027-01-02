@@ -12,7 +12,7 @@ import {
     CardTitle,
 } from "@/components/ui/card";
 
-export type QueueStatus = "In progress" | "Queued" | "Completed";
+export type QueueStatus = "In progress" | "Completed";
 
 /* Reusable Status Pill for any operation table */
 export function QueueStatusBadge({ status }: { status: QueueStatus }) {
@@ -22,11 +22,6 @@ export function QueueStatusBadge({ status }: { status: QueueStatus }) {
                 pill: "bg-sky-500/15 text-sky-600 dark:text-sky-400",
                 dot: "bg-sky-500",
             }
-            : status === "Queued"
-                ? {
-                    pill: "bg-amber-500/15 text-amber-600 dark:text-amber-400",
-                    dot: "bg-amber-500",
-                }
                 : {
                     pill: "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400",
                     dot: "bg-emerald-500",
@@ -82,7 +77,6 @@ export function WorkQueueShell<T extends { status: QueueStatus }>({
     const counts = {
         All: records.length,
         "In progress": records.filter((r) => r.status === "In progress").length,
-        Queued: records.filter((r) => r.status === "Queued").length,
         Completed: records.filter((r) => r.status === "Completed").length,
     };
 
@@ -146,7 +140,7 @@ export function WorkQueueShell<T extends { status: QueueStatus }>({
 
                     {/* Filter Tabs */}
                     <div className="flex flex-wrap gap-4 border-b pt-4 text-sm">
-                        {(["All", "In progress", "Queued", "Completed"] as const).map(
+                        {(["All", "In progress", "Completed"] as const).map(
                             (tab) => (
                                 <button
                                     key={tab}
