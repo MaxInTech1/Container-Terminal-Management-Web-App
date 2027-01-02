@@ -1,4 +1,4 @@
-import LoginForm  from "@/components/login-form"
+import LoginForm  from "@/components/Forms/LogIn/login-form"
 
 export default function loginPage() {
   return (
