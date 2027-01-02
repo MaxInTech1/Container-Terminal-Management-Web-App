@@ -11,8 +11,6 @@ import { useRef, useState } from "react";
 import { Check, ChevronDown } from "lucide-react";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuGroup, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger, } from "@/components/ui/dropdown-menu";
 
-
-
 const ALL_YARD_PERMISSIONS = [
     { id: "stack-containers", label: "Stack Containers", group: "Operations" },
     { id: "moves", label: "Moves", group: "Operations" },
@@ -59,7 +57,6 @@ export default function ProfilePageForm() {
         }
         alert("Profile updated!");
     };
-
 
     return (
         <div className="space-y-6">
@@ -145,7 +142,9 @@ export default function ProfilePageForm() {
                                 </div>
                             </div>
                         </div>
+
                         <Separator />
+                        
                         <div className="space-y-4">
                             <h3 className="text-sm font-semibold">Change Password</h3>
                             <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
@@ -181,7 +180,9 @@ export default function ProfilePageForm() {
                                 </div>
                             </div>
                         </div>
+                        
                         <Separator />
+                        
                         <div className="space-y-4">
                             <div className="flex items-center justify-between">
                                 <h3 className="text-sm font-semibold">Terminal Assignment (Read Only)</h3>
@@ -201,13 +202,8 @@ export default function ProfilePageForm() {
                                         className="bg-muted/50"
                                     />
                                 </div>
-
-
-
-
                                 <div className="space-y-2">
                                     <Label className="text-muted-foreground">Role & Assigned Duties</Label>
-
                                     <DropdownMenu>
                                         <DropdownMenuTrigger
                                             render={
@@ -223,7 +219,6 @@ export default function ProfilePageForm() {
                                             </span>
                                             <ChevronDown className="ml-2 size-4 shrink-0 text-muted-foreground" />
                                         </DropdownMenuTrigger>
-
                                         <DropdownMenuContent align="start" className="max-h-72 w-72 overflow-y-auto">
                                             <DropdownMenuGroup>
                                                 <DropdownMenuLabel className="flex items-center justify-between text-xs text-muted-foreground">
@@ -234,7 +229,6 @@ export default function ProfilePageForm() {
                                                 </DropdownMenuLabel>
                                             </DropdownMenuGroup>
                                             <DropdownMenuSeparator />
-
                                             <div className="space-y-1 p-1">
                                                 {ALL_YARD_PERMISSIONS.map((perm) => {
                                                     const isAllowed = ASSIGNED_PERMISSIONS.includes(perm.id);
@@ -259,12 +253,6 @@ export default function ProfilePageForm() {
                                         </DropdownMenuContent>
                                     </DropdownMenu>
                                 </div>
-
-
-
-
-
-
                                 <div className="space-y-2">
                                     <Label>Default Equipment (Engin)</Label>
                                     <Input
